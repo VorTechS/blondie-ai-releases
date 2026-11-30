@@ -1,0 +1,10 @@
+Gemma is provided under and subject to the Gemma Terms of Use found at gemma.ai/resources/terms
+
+Blondie distributes the unmodified Google Gemma 3n E2B LiteRT model file. This file matches Google’s published SHA-256 at the following source revision:
+https://huggingface.co/google/gemma-3n-E2B-it-litert-preview/tree/66c93e118deff9961db659f241678e61b847d165
+
+This distribution includes a copy of Google’s Gemma Terms of Use and Gemma Prohibited Use Policy. As a condition of receiving and using this model through Blondie, you agree to comply with Google’s Gemma Terms of Use, including its use restrictions in section 3.2 and the incorporated Gemma Prohibited Use Policy, and applicable laws. These requirements also apply to any further distribution of the model or model derivatives under the terms.
+
+Official terms: https://gemma.ai/resources/terms/
+Official prohibited-use policy: https://gemma.ai/resources/prohibited-use/
+These are third-party terms. Blondie is not affiliated with or endorsed by Google.
