@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "companions": [
+    {
+      "id": "capsule_stylised",
+      "version": "v2",
+      "file": "companions/capsule_stylised/v2/portrait.zip",
+      "size_bytes": 1092488,
+      "sha256": "56c85f8219cfa02ac629a93fe6172a5a1800512126f5ae210784d9df480d6772",
+      "thumbnail": "companions/capsule_stylised/v2/thumbnail.png",
+      "thumbnail_sha256": "b3a14a87272b3d775cfcc04c6bd247289bd418cae241d478e5353fcb98899491"
+    },
+    {
+      "id": "cat_stylised",
+      "version": "v2",
+      "file": "companions/cat_stylised/v2/portrait.zip",
+      "size_bytes": 1437193,
+      "sha256": "6025bc3e74a80a7eb8d652b84e773c46726088640c2e78300bab4708421ce773",
+      "thumbnail": "companions/cat_stylised/v2/thumbnail.png",
+      "thumbnail_sha256": "5a3b2a9bae3cfd318bf1ec9e66d6921356b1d0ec0a5f87c2fb47118b86921f38"
+    },
+    {
+      "id": "crocodile_stylised",
+      "version": "v2",
+      "file": "companions/crocodile_stylised/v2/portrait.zip",
+      "size_bytes": 1934549,
+      "sha256": "f896132cf535916b950d41bda6148ca58cb82ce3f8fcd7df4391fc1a423612e2",
+      "thumbnail": "companions/crocodile_stylised/v2/thumbnail.png",
+      "thumbnail_sha256": "9c55aa5ae004184a967feb79faa6339fc8f31b7bedf009a77a53a3f4a4e5c56a"
+    },
+    {
+      "id": "dog_stylised",
+      "version": "v2",
+      "file": "companions/dog_stylised/v2/portrait.zip",
+      "size_bytes": 1362533,
+      "sha256": "be9df5572c541c52f8b8323ffacc46b361646b458a1109abadc2aec246c3d2a7",
+      "thumbnail": "companions/dog_stylised/v2/thumbnail.png",
+      "thumbnail_sha256": "25bdb5148641111bb1c46e44dc97eaa8f5ef80b1ed7c611acc03459f8d266aaf"
+    },
+    {
+      "id": "dragon_stylised",
+      "version": "v2",
+      "file": "companions/dragon_stylised/v2/portrait.zip",
+      "size_bytes": 1944910,
+      "sha256": "bfc9a1879e7bb025e58c6317d8bb22a4cc253d0ec834566eed32d4cec0183d81",
+      "thumbnail": "companions/dragon_stylised/v2/thumbnail.png",
+      "thumbnail_sha256": "f614730d771951a0b0aef57580a02193b6cc0a9f00fe072d3072f6eb020b21d6"
+    },
+    {
+      "id": "explorer_stylised",
+      "version": "v2",
+      "file": "companions/explorer_stylised/v2/portrait.zip",
+      "size_bytes": 1519104,
+      "sha256": "86635cffa2c7ae0c2fa309e5b7e844eb7c6affd5c95f4e64e57730f73eb19700",
+      "thumbnail": "companions/explorer_stylised/v2/thumbnail.png",
+      "thumbnail_sha256": "f498edbee227819385f24e14b9af6e814917e14a04b4e049e13297b40a1a06ff"
+    },
+    {
+      "id": "fluffy_dragon_stylised",
+      "version": "v2",
+      "file": "companions/fluffy_dragon_stylised/v2/portrait.zip",
+      "size_bytes": 1844819,
+      "sha256": "638db305c1cb9d4f4db8496d76220e981ebc99019c00a076681db86268702c68",
+      "thumbnail": "companions/fluffy_dragon_stylised/v2/thumbnail.png",
+      "thumbnail_sha256": "4dabc61a3aa0cfae89f95ff8edef2b4619064c05a48b9c8200fd617fcaf96647"
+    },
+    {
+      "id": "fox_stylised",
+      "version": "v2",
+      "file": "companions/fox_stylised/v2/portrait.zip",
+      "size_bytes": 1482157,
+      "sha256": "f34e15919074ba483372b813be3b9a3053ca209963ccd154a9a4c15bf7848992",
+      "thumbnail": "companions/fox_stylised/v2/thumbnail.png",
+      "thumbnail_sha256": "975e5d6ba6a29c1390d013cb3d987ceb414ea355891281855ab9931635f46307"
+    },
+    {
+      "id": "hamster_stylised",
+      "version": "v2",
+      "file": "companions/hamster_stylised/v2/portrait.zip",
+      "size_bytes": 1771667,
+      "sha256": "208ec65da215f68551dc8ed633895a28a05aaddef59731a4a6cf13d472b1ee28",
+      "thumbnail": "companions/hamster_stylised/v2/thumbnail.png",
+      "thumbnail_sha256": "3524bf92be04189841856f68803b40767216d5aa06b22228f918b388f4dd87d1"
+    },
+    {
+      "id": "human_realistic",
+      "version": "v2",
+      "file": "companions/human_realistic/v2/portrait.zip",
+      "size_bytes": 2281292,
+      "sha256": "272e7b72b654ffa094c8e9a51e67e1854d2524c28d31e988c56a22ea60cfb810",
+      "thumbnail": "companions/human_realistic/v2/thumbnail.png",
+      "thumbnail_sha256": "c0a12d476528d345cf5f1202d004eb85dbad2013a32386395666f59d4f7ec688"
+    },
+    {
+      "id": "human_stylised",
+      "version": "v2",
+      "file": "companions/human_stylised/v2/portrait.zip",
+      "size_bytes": 2282614,
+      "sha256": "302b094f7c774eb525b0a638cc87e8bb96be64ddc01c5ecc2080c918f6d281ba",
+      "thumbnail": "companions/human_stylised/v2/thumbnail.png",
+      "thumbnail_sha256": "ec9a43d93183e04c234b4e2e6b644384ef522c284e5eafe451f23d37c2489bba"
+    },
+    {
+      "id": "monkey_stylised",
+      "version": "v2",
+      "file": "companions/monkey_stylised/v2/portrait.zip",
+      "size_bytes": 1672239,
+      "sha256": "0a808c44196f6a9383d2ad4c06eea80b1fb866b77ad48c794f082669390555c9",
+      "thumbnail": "companions/monkey_stylised/v2/thumbnail.png",
+      "thumbnail_sha256": "0d404cd5ecd579b4b408e2a866dd8ff0d316f2fdbf2d5918ecabebb94acee972"
+    },
+    {
+      "id": "owl_stylised",
+      "version": "v2",
+      "file": "companions/owl_stylised/v2/portrait.zip",
+      "size_bytes": 1941418,
+      "sha256": "f3e164a4ef2d6d9a4548a575058cc5cc38c728c79b946dc11248681cfc548ac2",
+      "thumbnail": "companions/owl_stylised/v2/thumbnail.png",
+      "thumbnail_sha256": "11e4b1f05ddb26a2b87c68ea5f510d060e7c2e2b4be30422fb8bdc73b4b4680f"
+    },
+    {
+      "id": "penguin_stylised",
+      "version": "v2",
+      "file": "companions/penguin_stylised/v2/portrait.zip",
+      "size_bytes": 1448925,
+      "sha256": "52863e88044114b66e05a97a65e1f5d419d7b6c43e3bb1da7791106d4d905a10",
+      "thumbnail": "companions/penguin_stylised/v2/thumbnail.png",
+      "thumbnail_sha256": "12bb26864f0d8ffb24e4a315278ef4e614984e7e100a47e41af76b048a8d7572"
+    },
+    {
+      "id": "pig_stylised",
+      "version": "v2",
+      "file": "companions/pig_stylised/v2/portrait.zip",
+      "size_bytes": 1637619,
+      "sha256": "6b9c6ac5dbaeec3bf163e1ceb9afd504bd203b30e8cb1d0542beca5a83be26bb",
+      "thumbnail": "companions/pig_stylised/v2/thumbnail.png",
+      "thumbnail_sha256": "dfb5d9e342cf9a9b8bd742c38603ea7be97ba5368a6a9e8f7f0b7eb26f726014"
+    },
+    {
+      "id": "rabbit_stylised",
+      "version": "v2",
+      "file": "companions/rabbit_stylised/v2/portrait.zip",
+      "size_bytes": 1430554,
+      "sha256": "a5cb705550a0ec9c59eb1b0603053649ab487ba3e5cef9a0dd42c4b62a030009",
+      "thumbnail": "companions/rabbit_stylised/v2/thumbnail.png",
+      "thumbnail_sha256": "d35c75c6bfd55821c288dd2431f0a5daa71c829190fd024520771a8a88f37a9f"
+    },
+    {
+      "id": "robot_stylised",
+      "version": "v2",
+      "file": "companions/robot_stylised/v2/portrait.zip",
+      "size_bytes": 1354622,
+      "sha256": "468b842709bd1df430a9ca6635ecfbebc35e7b0e9ec7dc22a111a951924ff95f",
+      "thumbnail": "companions/robot_stylised/v2/thumbnail.png",
+      "thumbnail_sha256": "bdddcdcc669e5898629f4da0ba31b04d96b0421b6afcbaff392833a8ae39604f"
+    },
+    {
+      "id": "rover_stylised",
+      "version": "v2",
+      "file": "companions/rover_stylised/v2/portrait.zip",
+      "size_bytes": 786089,
+      "sha256": "e283f65844ef28e0b6e3440c67c90beb216feca902f077e085f61f11c08c0eac",
+      "thumbnail": "companions/rover_stylised/v2/thumbnail.png",
+      "thumbnail_sha256": "0be4f56991d32c8e85c43192bd6e0d0055b320200d1e71cc6ae6f8c0483f3d85"
+    }
+  ]
+}
