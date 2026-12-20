@@ -125,6 +125,10 @@ If the list is empty, verify the model repository and connection. After changing
 
 For concrete examples, see [Skills and Everyday Use](SKILLS_AND_EVERYDAY_USE.md). If a skill does not appear, its catalogue, your build or the phone may not support it yet. Check for a compatible app update and try discovery later.
 
+### Try the Media Player
+
+Install and enable **Media Player** from Skills. If you previously installed Radio, the updated app recognises that existing skill and keeps saved stations; you do not need to install a second Radio skill. Tap the music-note pill on Blondie's home screen to open the player. Choose **Radio**, **Stored media** or **Favourites**; use the search box to narrow the current list. Choose **Add station** to look up a station or enter its stream address, tap play beside an item, and use the heart to add or remove a favourite. Android may ask for access to audio files when you choose stored media. On the phone, the mini-player also appears on Blondie's home while something is playing. See [Media Player](SKILLS_AND_EVERYDAY_USE.md#media-player) for voice commands, stream information and Android Auto.
+
 ## 10. Privacy, permissions and safety
 
 Android asks for some permissions at the moment you use a feature; others are special access switches in Android Settings. You can say no, and review or revoke access later in Android's app settings. Revoking access may stop the associated feature.
