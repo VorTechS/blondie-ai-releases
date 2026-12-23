@@ -31,7 +31,7 @@ Start with **Android Features**, **Assistant Management** and **World Clock**; a
 
 **Set up:** Install it as a starter skill and enable only the features you want. Android can request access separately when you use a feature. Other skills may request one of these features as a dependency; read the installation review.
 
-**Try:** “What's my battery level?” or “Open Maps.” On the reviewed build 443 emulator, the battery practice returned “I couldn't read your battery status right now”; the reason is under investigation. **If it doesn't work:** Check the feature is enabled and the destination app is installed. Some requests open Android settings or another app instead of changing a setting directly. Camera and notifications need their own access.
+**Try:** “What's my battery level?” or “Open Maps.” On the reviewed build 443 emulator, the battery question returned “I couldn't read your battery status right now.” A fix has passed emulator checks in a separate diagnostic build, but is not part of that tested 443 release; check your build for an update. **If it doesn't work:** Check the feature is enabled and the destination app is installed. Some requests open Android settings or another app instead of changing a setting directly. Camera and notifications need their own access.
 
 ### Assistant Management
 
