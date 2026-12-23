@@ -14,7 +14,7 @@ Training Ground is useful for testing phrases safely: it explains practice actio
 
 | Area | What it can help with | Try saying | What to know |
 | --- | --- | --- | --- |
-| Time and date | Read the phone's time or date. | “What time is it?” | Available commands depend on the active features. |
+| Time and date | Read the local time or ask for the time in places around the world. | “What time is it?”; “What time is it in Tokyo?” | World Clock must be available and enabled. If a place is ambiguous or unrecognised, try a city or specify a region; some countries span multiple time zones. |
 | Battery and phone | Check battery level or open supported device controls and apps. | “What's my battery level?”; “Open maps.” | Some controls open Android settings rather than changing them silently. |
 | Weather | Read current or forecast information. | “What's the weather tomorrow?” | Weather normally needs network access; local weather may need location. |
 | Calendar | Find or create supported appointments and plan a journey to the next one. | “What's on my calendar?”; “When was my last dentist appointment?” | Calendar access, a selected calendar and suitable details may be needed. Review before saving or deleting. |
@@ -74,13 +74,13 @@ Calendar results, photos, scans, translations and some other supported outputs c
 
 ## Notification privacy, app defaults and contact links
 
-Open **Settings → App Notifications** and configure the apps you want Blondie to handle. READ and DRIVING control announcements in their respective modes; the privacy-rule master switch, each app's rule switch and individual rule toggles are separate controls.
+Open **Settings → App Notifications** and configure the apps you want Blondie to handle. READ and DRIVING control announcements in their respective modes; each app's privacy-rule switch and individual rule toggles are separate controls.
 
 A privacy action can show a neutral notification in Blondie, hide it from Blondie while leaving Android's notification, or attempt to suppress and remove an eligible notification from the shade. A normal/allow exception permits ordinary handling, subject to the other app and driving switches; it is not a promise that every notification will be spoken. Shade removal occurs after Android posts the notification, may be briefly visible, and cannot reliably remove every notification. Existing saved history is not erased when you add a rule.
 
 In an application's privacy settings, you can choose a default and add contact or sender exceptions. A contact can be selected before they send a notification. A contact rule may match directly if the app supplies the contact or matching email identity, or through a user-confirmed **contact link** to an app-specific sender. Use **Manage Contact Links** to choose a contact and an identifiable sender from a current or recent notification, then confirm the association. Links are shared across rules for that app and can be reviewed or removed; removing one can affect rules that rely on it.
 
-If the app supplies no reliable sender identity, Blondie cannot safely guess from a display name. A rule can show that it is waiting for a link; until a notification matches, the applicable application default applies. Recent sender choices are held temporarily during the running session and can expire; they are not the same as a permanent record of every notification. Review the master, app and rule switches as well as the link when testing.
+If the app supplies no reliable sender identity, Blondie cannot safely guess from a display name. A rule can show that it is waiting for a link; until a notification matches, the applicable application default applies. Recent sender choices are held temporarily during the running session and can expire; they are not the same as a permanent record of every notification. Review the app and individual rule switches as well as the link when testing.
 
 ## Routines and places
 
@@ -98,7 +98,7 @@ Some builds can change an existing app-specific contact rule when you arrive at 
 
 In **Routines → Manage routines**, choose **Create place privacy routine**, select the place, arrival or departure, driving-mode condition, local time window, contact rule and action. Review and save. Equal start/end times mean all day; other windows include the start and exclude the end, and can cross midnight. Android can deliver a location event late: time and driving mode are checked when it is delivered. If a rule's contact or app target has changed, the routine does not silently target a different rule.
 
-The routine changes the rule's action; it does not turn on a paused rule, the app switch or the master privacy switch. **Allow normally** remains subject to READ and DRIVING controls. If a contact has no matching identifier or link, an action change does not make the sender identifiable. The routine management view can show monitoring and last-result information. Do not rely on location events for safety-critical tasks.
+The routine changes the rule's action; it does not turn on a paused rule, or the app switch. **Allow normally** remains subject to READ and DRIVING controls. If a contact has no matching identifier or link, an action change does not make the sender identifiable. The routine management view can show monitoring and last-result information. Do not rely on location events for safety-critical tasks.
 
 ### Add a place from Google Maps
 
@@ -114,7 +114,7 @@ Android permissions can be revoked, third-party apps can change their interfaces
 
 Install and enable **Media Player** in Skills. It incorporates the previous Radio skill: existing Radio installations and saved stations are retained, rather than requiring a separate Radio installation. Availability depends on the app version and catalogue.
 
-On Blondie's phone home, tap the **music-note pill** to open the player. **Home** offers quick access to saved items; select **Radio**, **Stored media** or **Favourites** to browse, and use the search field to filter the current view. Use **Add station** to find a station by name or enter a stream address. Tap an item to play it and its heart to add or remove it from favourites. The phone's mini-player shows current playback and controls while you use Blondie. Android may request permission before listing audio stored on the phone.
+On Blondie's phone home, tap the **music-note pill** to open **Your Media**. The home view includes **Recently Played**; select **Radio**, **Media** or **Favourites** to browse, and use the search field to filter the current view. Use **Add station** to find a station by name or enter a stream address. Tap an item to play it and its heart to add or remove it from favourites. The phone's mini-player shows current playback and controls while you use Blondie. Android may request permission before listing audio stored on the phone.
 
 Try “Play radio 1”, “Stop radio”, “Reconnect radio” or “What's playing?” A station can provide track information in its stream, which Blondie displays and can report when asked. Not every station sends it, and text or artwork may be missing or delayed. When a securely available directory icon matches the station and stream, Blondie can use it; otherwise it shows a default image. Streaming uses network data and can buffer or disconnect when coverage changes.
 
@@ -127,6 +127,6 @@ Blondie's Android Auto experience depends on the phone app, the Android Auto hos
 3. Check the car screen and spoken prompts. Depending on the available feature and notification, Blondie can present supported messages or offer a supported reply flow. Read-back, reply and locked-chat handling have restrictions and need more real-car testing. If the phone cannot identify a sender or a conversation safely, it may offer less information or refuse an action.
 4. Respect the phone's lock and privacy settings and review any spoken recipient/message confirmation. If the car, microphone or notification path does not behave as expected, stop testing and use the phone later when safely parked.
 
-In internal-test builds that include the Android Auto media experience, a music icon appears next to **Tap to speak** and a **Media** entry appears on Blondie's car home. Browse **Radio**, **Stored media** and **Favourites** there. While something is playing, a mini-player can appear at the bottom with the current item and available controls; tap it for the full playback screen. **Notifications** opens Blondie's driving-filtered notification inbox. The phone and car share playback and favourites. The car media layout uses newer Android Auto templates, so it depends on the host and testing configuration and is not available on every car or Play track. It has been exercised in an emulator, but real-car validation remains outstanding.
+In internal-test builds that include the Android Auto media experience, a music icon appears next to **Tap to speak** and a **Media** entry appears on Blondie's car home. Open **Your Media** to browse the available sources, favourites and recently played items. While something is playing, a mini-player can appear at the bottom with the current item and available controls; tap it for the full playback screen. **Notifications** opens Blondie's driving-filtered notification inbox. The phone and car share playback and favourites. The car media layout uses newer Android Auto templates, so it depends on the host and testing configuration and is not available on every car or Play track. It has been exercised in an emulator, but real-car validation remains outstanding.
 
 A phone's **Driving Mode** is a separate setting from the Android Auto connection; check both if a driving-only rule or routine is involved.

@@ -4,7 +4,12 @@
 
 Blondie is a work in progress. Features, labels, models and available skills vary with the app version, device, permissions and repository. Some functions are still being tested, particularly background location routines, Android Auto and integrations with other apps. Try important actions yourself and check the result in the relevant app.
 
-**New here? Start with the [Getting Started guide](GETTING_STARTED.md).** For examples and individual features, see the [Skills and Everyday Use guide](SKILLS_AND_EVERYDAY_USE.md). Read the [privacy information](privacy.html) before deciding which permissions and services to enable.
+**Choose where to start:**
+
+- **New to Blondie?** Follow the [first few minutes](GETTING_STARTED.md#start-here-your-first-few-minutes), then use the rest of the guide when you are ready.
+- **Want to try a feature?** See [recommended starter skills](GETTING_STARTED.md#recommended-starter-skills), then browse [Skills and Everyday Use](SKILLS_AND_EVERYDAY_USE.md) for examples and requirements.
+- **Configuring models or integrations?** See [local AI](GETTING_STARTED.md#7-choose-a-local-ai-model), [speech recognition](GETTING_STARTED.md#8-choose-a-speech-recognition-model), and [bridge or cloud setup](GETTING_STARTED.md#12-optional-a-bridge-or-cloud-provider).
+- **Checking permissions or data?** Read [privacy and safety](GETTING_STARTED.md#10-privacy-permissions-and-safety) and the [privacy information](privacy.html).
 
 ## What can Blondie help with?
 

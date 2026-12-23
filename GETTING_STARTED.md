@@ -1,8 +1,38 @@
 # Getting Started with Blondie
 
+Screenshots and checked screen labels below are from Blondie 1.4.43 (build 443) on an Android emulator. Your version, colours, available skills and phone may look different.
+
 This guide assumes you are new to Blondie and may not have set up an Android assistant before. You do not need to do everything at once. Start with the welcome tour, a microphone and one simple question; add other features when you want them.
 
 **In this guide:** [Install and open](#1-install-and-open-blondie) · [Learn the screen](#2-learn-the-main-screen) · [Make Blondie yours](#3-make-blondie-yours) · [Choose a voice](#4-choose-blondies-speaking-voice) · [Practise safely](#5-practise-in-training-ground) · [Focus on your voice](#6-help-blondie-focus-on-your-voice) · [Local AI](#7-choose-a-local-ai-model) · [Speech recognition](#8-choose-a-speech-recognition-model) · [Skills](#9-add-and-manage-skills) · [Privacy](#10-privacy-permissions-and-safety) · [Help](#11-if-something-doesnt-work)
+
+## Start here: your first few minutes
+
+You can try Blondie without changing your phone's home screen, creating an AI account or granting every permission. Keep this guide open on another device if that makes following the steps easier.
+
+1. **Install and open:** Use the project’s authorised installation channel. If you are a Play tester, accept the invitation with the Google account you will use on the phone. Open **Blondie** from your apps.
+2. **Follow the welcome tour if offered:** Choose the audio devices you want to use; **Automatic** is a reasonable starting point. You can change your name and other choices later. To return to the tour, open Settings using the gear and look for **WELCOME TOUR**.
+3. **Try typing first:** Tap the pencil or text input, type “What time is it?” and tap **SEND**. Look for the answer. If the command is unavailable, check that its skill is installed and enabled; use **SKILLS** to inspect available features.
+4. **Try speaking:** Tap the companion, allow microphone access if you want to speak, then say “What time is it?” and pause. If the app asks for a speech model, follow its download instructions; a network connection and free space may be needed. You can continue using typed input if you prefer.
+5. **Check the result:** If you see text but hear nothing, check the phone's volume, **MUTE** and **Spoken Voice Replies**. For microphone or speaker checks, open the gear and **TRAINING GROUND**. Practice explains what an action would do without carrying it out.
+6. **Add one feature when ready:** Open **SKILLS**, read a skill's description and dependencies, then install and enable it if offered. Give Android access only when you want the associated feature. Try a simple example and check the result.
+
+For a suggested first download, see [Recommended starter skills](#recommended-starter-skills).
+
+**For better battery life, start with wake-word listening off.** You can still tap the companion to speak or type a request. You can enable hands-free wake-word listening later if you prefer.
+
+You can stop here and return later. To make Blondie your home screen, set up a wake word, choose a voice, or add models, follow the relevant sections below. If anything looks different, use the app's labels and ask your build provider for help.
+
+### Choose your next step
+
+| I want to... | Go to |
+| --- | --- |
+| Understand the buttons or use the wake word | [Learn the main screen](#2-learn-the-main-screen) |
+| Change the companion or speaking voice | [Make Blondie yours](#3-make-blondie-yours) · [Choose a voice](#4-choose-blondies-speaking-voice) |
+| Practise safely or fix audio | [Training Ground](#5-practise-in-training-ground) · [Troubleshooting](#11-if-something-doesnt-work) |
+| Add features and see examples | [Starter skills](#recommended-starter-skills) · [Manage skills](#9-add-and-manage-skills) · [Everyday use](SKILLS_AND_EVERYDAY_USE.md) |
+| Understand permissions and data | [Privacy and safety](#10-privacy-permissions-and-safety) |
+| Configure local models, a bridge or cloud provider | [Local AI](#7-choose-a-local-ai-model) · [Speech recognition](#8-choose-a-speech-recognition-model) · [Bridge and cloud](#12-optional-a-bridge-or-cloud-provider) |
 
 > Screens and labels can differ by app version, phone and enabled skills. Some options appear only in **ADVANCED** settings or the **EXPERIMENTAL** tab. Android permission screens also vary by manufacturer.
 
@@ -13,9 +43,17 @@ This guide assumes you are new to Blondie and may not have set up an Android ass
 3. You may use Blondie like an ordinary app. If you want her as your home screen, choose Blondie in Android's **Default apps → Home app** settings. The exact path can differ on your phone. You can switch back to your previous home app in the same Android settings.
 4. You need an Android phone supported by the build, sufficient free storage for any models you download and an internet connection for downloads and online features. Android 8.0 or later is the build's minimum, but not every phone meets the other hardware or processor requirements.
 
+![Welcome tour audio screen with automatic microphone and speaker choices, speaker test, microphone boost and wait-after-speaking controls.](images/welcome-step-2.png)
+
+*Automatic is a practical starting point for the microphone and speaker.*
+
 **Permissions:** microphone access is needed for spoken input; other access is requested for the feature that needs it. You do not need to grant everything to try Blondie. See [Privacy, permissions and safety](#10-privacy-permissions-and-safety).
 
 ## 2. Learn the main screen
+
+![Blondie main screen showing the companion in the centre, settings gear at the top, pencil near the bottom and SKILLS button.](images/main-screen.png)
+
+*The main screen in build 443. Tap the gear for Settings or SKILLS to browse features.*
 
 - **Companion / eye:** tap it to speak. Wait for the listening indication, say “What time is it?” and pause. If a finish button is shown, you can tap it when you have finished.
 - **Pencil / text input:** show the typing field if you prefer not to speak. Type a request and tap **SEND**.
@@ -29,18 +67,32 @@ A status label tells you whether Blondie is listening or processing. Give her ti
 
 ### Try the wake word, if you want it
 
+![Welcome tour wake-word screen with the optional wake-word listening switch off.](images/welcome-step-5.png)
+
+*In the welcome tour, leave Wake-word listening off for the battery-saving starting option.*
+
+**Recommended to start: leave wake-word listening off to save battery.** Blondie will not continually listen for her name, but you can still tap the companion to speak or type a request. In the welcome tour, leave **Wake-word listening** off. To change it later, open **Settings → KEY FEATURES → VOICE & HEARING**, find **Wake word**, and choose **Off**. The available choices may also include driving only and always. If the setting is missing, check that the relevant voice feature is enabled and search Settings for “wake”.
+
 The wake word lets Blondie listen for her chosen name before a command. It is optional: the eye and typed input work without it. In **Settings → Voice & Hearing**, look for the wake-word setting and choose its scope. Say the name and the whole request together, for example “Blondie, what time is it?” The wake word can be restricted by driving, lock, quiet-hours or battery settings. A renamed companion is used as the wake name, but actual recognition depends on the configured wake system; practise after changing it.
 
 Wake listening can use more battery and may be affected by Android background restrictions. Follow the listening indicators and make sure people nearby know when a microphone is active. **Conversation mode** is a separate optional setting that can listen briefly for follow-ups after a conversation begins; it ends on silence or when stopped as shown in the app.
 
 ## 3. Make Blondie yours
 
-1. Tap the **gear**, choose **KEY FEATURES**, and open **COMPANION & APPEARANCE**. If you cannot see it, clear Settings search and return to Key Features.
+1. From Blondie’s main screen, tap the **gear** to open Settings. Choose **KEY FEATURES**, then open **COMPANION & APPEARANCE**. If you cannot see it, clear Settings search and return to Key Features.
 2. Enter a **Companion Name & Wake Word** if you want something other than Blondie, and an **Owner Name** if you want her to address you by name. Finish editing or move out of the field so the change is saved.
-3. Tap **CHOOSE APPEARANCE** to preview and select an available companion. Some releases also offer downloadable or importable appearance packs; use only packs from a source you trust. Availability depends on the build and catalogue.
+3. Tap the appearance button, labelled with the current choice, for example **APPEARANCE: EYE**. Browse the available companions and select the one you like. Return to the main screen to see your choice. You can come back and change it as often as you like. Some releases also offer downloadable or importable appearance packs; use only packs from a source you trust. Availability depends on the build and catalogue.
 4. Tap a **Theme Colour** swatch. Supported parts of the companion and interface use the selected theme.
 5. In the same section you can show or hide the camera icon and adjust photo capture sound. Some phones require a shutter sound even when Off is selected.
 6. Optional settings such as blinking, clock hands, personality and conversation can be adjusted later. Personality and automatic memory are separate choices; do not assume a conversation is remembered just because conversation mode is on.
+
+![Companion appearance settings with an eye preview, APPEARANCE: EYE button, import button and theme colours.](images/companion-appearance.png)
+
+*The appearance button shows the current selection.*
+
+![Appearance chooser listing built-in companions and a search field.](images/appearance-chooser.png)
+
+*Browse the available appearances; select one or use Cancel to keep the current choice.*
 
 Changes are personal preferences, not authentication. If you share your phone, consider what names, messages, notifications and memories are visible to someone else.
 
@@ -54,12 +106,23 @@ There are three different things that are easily confused:
 | **Speech recognition model** | Turns what you say into words for Blondie to interpret. |
 | **Local AI / LLM** | Helps with compatible conversation, planning or image tasks; it is not the microphone or speaking voice. |
 
+During the welcome tour, the **Tell me about you** screen also offers **VOICE: SYSTEM DEFAULT** and **PREVIEW VOICE**. Your name and email are optional; the screen says email is used for a server profile and is not needed for standalone use.
+
+![Welcome tour profile screen with optional name and email fields, spoken replies switch, system default voice button and preview voice button.](images/welcome-step-3.png)
+
+![Choose Blondie’s voice dialog showing System Default Voice and other available voice names.](images/voice-picker.png)
+
+*Voice names depend on the engines and voices available on the device.*
+
 To change the speaking voice:
 
 1. In **Settings → KEY FEATURES → VOICE & HEARING**, check **Spoken Voice Replies** is on.
 2. Find **Blondie TTS Voice** and tap **CHANGE VOICE**.
 3. Use **PLAY** to listen to an available voice, then tap the voice you want. You can return to **System Default Voice**. The list comes from the text-to-speech engines and voices available on your phone; it will differ between devices.
-4. Adjust **Voice Pitch** if you wish. In **Training Ground**, choose the voice assistant speaker and use **TEST SPEAKER**.
+4. Return to Voice & Hearing and adjust **Voice Pitch** if you wish. In **Training Ground**, choose the voice assistant speaker and use **TEST SPEAKER**. Raise your phone’s media volume if you cannot hear the preview.
+5. If the voice you want is missing, check the available **voice engine** and its installed voices on your phone. **CHANGE VOICE ENGINE** is an advanced option; a different engine or voice may need a separate download or internet connection. You can stay with the system default and change it later.
+
+**A simple starting choice:** keep the system default voice, test it, and change it only if you want a different sound. The speaking voice is separate from the model that recognises your speech.
 
 An Android or provider voice may require an additional phone download or network access. Prefer an on-device voice when available if offline speech matters, and test it with the network disconnected. Installing a local AI model does not automatically install a particular Android speaking voice.
 
@@ -117,8 +180,20 @@ If the list is empty, verify the model repository and connection. After changing
 ## 9. Add and manage skills
 
 1. Return to the main screen and tap **SKILLS**. Search by name, or tap a letter header to jump through the list.
+
+   ![Skills catalogue showing Android Features installed and Assistant Management available, with Review Selection at the bottom.](images/skills-catalogue.png)
+
+   *The catalogue shows whether each item is installed or available; your list may differ.*
 2. Tap a skill to read its description, features, publisher/access information where available, compatibility and installed state. A skill listed in the catalogue is not necessarily installed or enabled.
+
+   ![Assistant Management skill details with its description, publisher, access information and Add to Install button.](images/skill-details.png)
+
+   *Example: review a skill’s description and declared access before adding it.*
 3. For an available skill, choose **ADD TO INSTALL** (or the equivalent selection shown), return to the list and select other skills if you wish. Tap **REVIEW SELECTION**, read the proposed skills, dependencies and changes, and confirm only if you agree. Wait for the result.
+   ![Review Installation screen listing Assistant Management, its publisher and declared access, with Confirm Changes and Back buttons.](images/skills-review.png)
+
+   *Review the proposed installation and access before choosing Confirm Changes; Back returns without installing.*
+
 4. Open an installed skill's details to **ENABLE SKILL** or **DISABLE SKILL**, or manage individual features where offered. A settings gear beside an installed skill opens settings belonging to that skill when available. Labels and the exact selection flow can vary with the app version.
 5. Android may ask separately for a permission when a feature is used. Installing or enabling a skill does not grant Android permissions. A skill can also require a model, another skill, an installed app or an internet connection.
 6. To remove a package, review the displayed uninstall/dependency choices before confirming. Some built-in features or saved content may remain; do not assume either that all data will be deleted or that all integrations continue working.
@@ -127,7 +202,26 @@ For concrete examples, see [Skills and Everyday Use](SKILLS_AND_EVERYDAY_USE.md)
 
 ### Try the Media Player
 
-Install and enable **Media Player** from Skills. If you previously installed Radio, the updated app recognises that existing skill and keeps saved stations; you do not need to install a second Radio skill. Tap the music-note pill on Blondie's home screen to open the player. Choose **Radio**, **Stored media** or **Favourites**; use the search box to narrow the current list. Choose **Add station** to look up a station or enter its stream address, tap play beside an item, and use the heart to add or remove a favourite. Android may ask for access to audio files when you choose stored media. On the phone, the mini-player also appears on Blondie's home while something is playing. See [Media Player](SKILLS_AND_EVERYDAY_USE.md#media-player) for voice commands, stream information and Android Auto.
+Install and enable **Media Player** from Skills. If you previously installed Radio, the updated app recognises that existing skill and keeps saved stations; you do not need to install a second Radio skill. Tap the music-note pill on Blondie's home screen to open the player. Choose **Radio**, **Media** or **Favourites**; use the search box to narrow the current list. Choose **Add station** to look up a station or enter its stream address, tap play beside an item, and use the heart to add or remove a favourite. Android may ask for access to audio files when you choose stored media. On the phone, the mini-player also appears on Blondie's home while something is playing. See [Media Player](SKILLS_AND_EVERYDAY_USE.md#media-player) for voice commands, stream information and Android Auto.
+
+### Recommended starter skills
+
+Open **SKILLS** on the main screen. Start with the small selection below if your catalogue offers them. The names can differ between releases: read each description and check its installed and enabled status. An installed skill does not need to be downloaded again. These are recommendations, not a requirement to grant every permission or install every feature.
+
+| Look for | Why start here | First thing to try |
+| --- | --- | --- |
+| **Android Features** (sometimes shown as **Android**) | Provides supported phone features such as app launching, battery status and handoffs to Android apps. Individual features can need their own access. | Ask “What's my battery level?” or “Open Maps.” |
+| **Assistant Management** (companion and assistant settings) | Supports assistant management, including profile and appearance-related actions. The catalogue may use different companion wording in your build; look for the description if the name differs. A companion appearance pack is a separate download from a skill. | Open **Settings → KEY FEATURES → COMPANION & APPEARANCE**, choose a name and preview an appearance. |
+| **Voice and Hearing** (in Settings) | Configure spoken replies, microphone and wake-word options. It is a settings section; a separately downloadable skill with this exact name was not verified in build 443. | Keep wake-word listening **Off**, select a speaking voice, and practise in Training Ground. |
+| **World Clock** / **Local Time and Date** | Ask the local time or the time in places around the world. World Clock includes Local Time and Date and UTC Time as individual features. | Type or ask “What time is it in Tokyo?” or “What time is it?” |
+
+On a fresh emulator profile, Android Features, Assistant Management and World Clock were available. Selecting all three and confirming the review installed and enabled the selected features; the review listed no additional bundles. A typed “What time is it in Tokyo?” returned Tokyo’s local time. The exact catalogue and defaults may differ in your build. For an unrecognised or ambiguous location, try a major city or specify a region; countries can span more than one time zone.
+
+If one is absent, already installed or named differently, use the catalogue description and your build provider's instructions; don't install an unrelated item just because its name is similar. Some settings may be available before a package is installed, depending on the build. Follow the app's dependency review rather than assuming a particular set is always required.
+
+**Then choose what is useful to you:** try **Notes and Lists** for a shopping list; **Weather** for forecasts; or **Media Player** for radio and audio. Calendar, messaging, notifications and Android Auto are optional: add them when you want them and review their permissions and other requirements. A separate voice engine or voice pack is also optional; start with the phone's system voice. A speech recognition model and a local AI model are separate downloads from skills and from each other.
+
+To install: open each desired skill, choose **ADD TO INSTALL** if offered, then **REVIEW SELECTION**. Read the proposed skills and dependencies, confirm, and wait for completion. Reopen the details to enable the skill or features if necessary. If a download or dependency fails, read the result and retry when the catalogue and network are available. Test the feature in Training Ground or with a simple real command. Android permission prompts are separate and can be declined.
 
 ## 10. Privacy, permissions and safety
 
@@ -153,7 +247,7 @@ Notification suppression is an attempt to remove an eligible notification after 
 | No sound | Check **Spoken Voice Replies**, phone volume, speaker route and **TEST SPEAKER**. A Bluetooth device may be taking the audio. |
 | No local model | Check internet, repository address, storage, compatibility, terms and download status. Use **CHANGE MODEL** only after a compatible download finishes. |
 | A skill or setting is missing | Check the installed/enabled state, dependencies, app version, permissions and whether **ADVANCED** is selected. Use the Settings search or in-app Commands guide. |
-| Place or privacy rule didn't run | Check saved place, monitoring permissions, time window, driving condition, rule/master/app switches and sender link. Android can delay location events. |
+| Place or privacy rule didn't run | Check saved place, monitoring permissions, time window, driving condition, app and individual rule switches and sender link. Android can delay location events. |
 | A message didn't send | Review the recipient, confirmation, app installation, permissions and accessibility setup. Check the destination app; do not assume delivery from a spoken request alone. |
 
 For individual examples and the limits of chains and retained results, continue with [Skills and Everyday Use](SKILLS_AND_EVERYDAY_USE.md). Return to the [project overview](README.md).
