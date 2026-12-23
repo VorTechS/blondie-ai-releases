@@ -250,7 +250,7 @@ Notification suppression is an attempt to remove an eligible notification after 
 | No local model | Check internet, repository address, storage, compatibility, terms and download status. Use **CHANGE MODEL** only after a compatible download finishes. |
 | Downloaded model does not answer or Blondie closes | Reopen Blondie, check device compatibility and free storage, and try a short question again. If it still fails, choose another compatible model or routing option and report the app version and device. Do not assume a successful download proves the model will run. |
 | A skill or setting is missing | Check the installed/enabled state, dependencies, app version, permissions and whether **ADVANCED** is selected. Use the Settings search or in-app Commands guide. |
-| Place or privacy rule didn't run | Check saved place, monitoring permissions, time window, driving condition, app and individual rule switches and sender link. Android can delay location events. |
+| Place or privacy rule didn't run | Check the saved place and monitoring, precise/background location and notification permissions; for privacy rules also check the time window, driving condition, app and rule switches and sender link. A place can be saved from a stale location and Android can delay events. See [Places and Navigation](SKILL_GUIDES.md#places-and-navigation). |
 | A message didn't send | Review the recipient, confirmation, app installation, permissions and accessibility setup. Check the destination app; do not assume delivery from a spoken request alone. |
 
 For individual examples and the limits of chains and retained results, continue with [Skills and Everyday Use](SKILLS_AND_EVERYDAY_USE.md). Return to the [project overview](README.md).

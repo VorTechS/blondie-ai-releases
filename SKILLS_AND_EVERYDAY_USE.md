@@ -104,7 +104,7 @@ The routine changes the rule's action; it does not turn on a paused rule, or the
 
 ### Add a place from Google Maps
 
-In Google Maps, open an individual place or dropped pin and use **Share → Blondie**. In Blondie's share review, choose **SAVE AS PLACE** if offered. Blondie resolves supported Google Maps links, asks for a name and shows the location for review; you can open the location in Maps before confirming. A link that does not expose reliable coordinates is rejected rather than guessed. A saved place is a separate copy on this phone and does not automatically follow later changes to the Google Maps entry. Alternatively, use **Saved places → Save current location** while you are at the place.
+In Google Maps, open an individual place or dropped pin and use **Share → Blondie**. In Blondie's share review, choose **SAVE AS PLACE** if offered. Blondie resolves supported Google Maps links, asks for a name and shows the location for review; you can open the location in Maps before confirming. A link that does not expose reliable coordinates is rejected rather than guessed. A saved place is a separate copy on this phone and does not automatically follow later changes to the Google Maps entry. Alternatively, use **Saved places → Save current location** while you are at the place. In a build 443 emulator test, that current-location method once saved an old cached fix without warning; ensure the phone has a current fix and verify the place before relying on it. The [place-reminder guide](SKILL_GUIDES.md#places-and-navigation) covers setup, permissions and the tested limitations.
 
 ## Data, devices and real-world use
 
