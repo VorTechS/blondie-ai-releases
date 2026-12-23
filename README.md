@@ -7,7 +7,7 @@ Blondie is a work in progress. Features, labels, models and available skills var
 **Choose where to start:**
 
 - **New to Blondie?** Follow the [first few minutes](GETTING_STARTED.md#start-here-your-first-few-minutes), then use the rest of the guide when you are ready.
-- **Want to try a feature?** See [recommended starter skills](GETTING_STARTED.md#recommended-starter-skills), then browse the [skill-by-skill reference](SKILL_REFERENCE.md) and [Skills and Everyday Use](SKILLS_AND_EVERYDAY_USE.md) for examples and requirements.
+- **Want to try a feature?** See [recommended starter skills](GETTING_STARTED.md#recommended-starter-skills), then use the [individual skill guides](SKILL_GUIDES.md) for setup, examples and troubleshooting, the [quick skill reference](SKILL_REFERENCE.md), and [Skills and Everyday Use](SKILLS_AND_EVERYDAY_USE.md).
 - **Configuring models or integrations?** See [local AI](GETTING_STARTED.md#7-choose-a-local-ai-model), [speech recognition](GETTING_STARTED.md#8-choose-a-speech-recognition-model), and [bridge or cloud setup](GETTING_STARTED.md#12-optional-a-bridge-or-cloud-provider).
 - **Checking permissions or data?** Read [privacy and safety](GETTING_STARTED.md#10-privacy-permissions-and-safety) and the [privacy information](privacy.html).
 
@@ -55,6 +55,7 @@ Blondie is an assistant, not a substitute for your judgement. Review recipients,
 ## Where to get help
 
 - [Getting Started: installation, companion, models, voices and Training Ground](GETTING_STARTED.md)
+- [Individual skill guides: setup, examples and troubleshooting](SKILL_GUIDES.md)
 - [Skills and Everyday Use: examples, chains, privacy, routines and troubleshooting](SKILLS_AND_EVERYDAY_USE.md)
 - In Blondie: **Settings → Commands** and **Training Ground**. Search for a command or use the suggested practice phrases.
 - [Releases and available downloads](https://github.com/VorTechS/blondie-ai-releases/releases)

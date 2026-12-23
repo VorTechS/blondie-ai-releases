@@ -2,6 +2,8 @@
 
 Use this guide to choose a skill and make a first attempt. The names below reflect the **1.4.43 (build 443)** emulator catalogue inspected for this review; another build or catalogue can offer a different selection. A listed skill is not necessarily installed, enabled, compatible or fully tested on your device. Examples are starting points, not promises that every wording will work. The in-app **COMMANDS & HELP** screen shows the commands currently available to you.
 
+For more detailed setup, permissions, examples and troubleshooting for each catalogue entry, see the [individual skill guides](SKILL_GUIDES.md). They also cover selected newer source-defined packages separately.
+
 To get a skill, tap **SKILLS**, open its details, choose **ADD TO INSTALL**, then **REVIEW SELECTION**. Read the proposed changes and confirm if you agree. Check its installed and enabled features afterwards. Android permissions are separate and can be declined. For screenshots and a recommended first selection, see [Getting Started](GETTING_STARTED.md#recommended-starter-skills).
 
 **Browse by topic:** [Phone and everyday life](#phone-companion-and-everyday-life) · [Communication and sharing](#communication-and-sharing) · [Media and driving](#media-search-and-driving) · [Speaking voices](#optional-speaking-voice-engines)
