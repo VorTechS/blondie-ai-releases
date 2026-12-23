@@ -162,6 +162,8 @@ If a guest needs to speak to Blondie, focus may reduce or exclude their voice; t
 
 A local AI model is a downloaded file that the phone runs for supported tasks. It can be large, take time to load and use substantial memory, battery and storage. A smaller compatible model is a sensible first experiment on a modest phone; a vision task needs a model that actually supports vision. Model availability and licences can change.
 
+An offered or downloaded model is not a guarantee that it will run on your particular device. Try a short question after setup. If Blondie closes or the model cannot respond, reopen the app, check the model's requirements and available storage, and try a different compatible model or routing option. A local-model crash was observed in build 1.4.43 on an Android emulator; its cause has not been established, and that result does not establish how your phone will behave.
+
 1. Connect to a suitable Wi-Fi network, charge the phone and allow plenty of free storage. Ask the person providing your Blondie build for the **model repository address** if you have not been given one. A repository can be unavailable or temporarily offline; do not paste an address you do not trust.
 2. Open **Settings → EXPERIMENTAL → MODEL REPOSITORY**. Enter the repository's direct HTTPS address if needed, then tap **DISCOVER REPOSITORY MODELS**. Play builds require a suitable secure direct address. Check the status message.
 3. Read each model's description, size and compatibility. Choose a compatible model for the task you want and tap **DOWNLOAD**. Some models require you to review and accept their terms before download. Do not accept terms you do not understand. Wait for download and verification to complete; if a paused download is offered, use **RESUME**.
@@ -246,6 +248,7 @@ Notification suppression is an attempt to remove an eligible notification after 
 | She hears the wrong person | Re-record Focus on my voice in a quiet room, compare microphone routes and reduce noise. It is not perfect; turn it off when another person should speak. |
 | No sound | Check **Spoken Voice Replies**, phone volume, speaker route and **TEST SPEAKER**. A Bluetooth device may be taking the audio. |
 | No local model | Check internet, repository address, storage, compatibility, terms and download status. Use **CHANGE MODEL** only after a compatible download finishes. |
+| Downloaded model does not answer or Blondie closes | Reopen Blondie, check device compatibility and free storage, and try a short question again. If it still fails, choose another compatible model or routing option and report the app version and device. Do not assume a successful download proves the model will run. |
 | A skill or setting is missing | Check the installed/enabled state, dependencies, app version, permissions and whether **ADVANCED** is selected. Use the Settings search or in-app Commands guide. |
 | Place or privacy rule didn't run | Check saved place, monitoring permissions, time window, driving condition, app and individual rule switches and sender link. Android can delay location events. |
 | A message didn't send | Review the recipient, confirmation, app installation, permissions and accessibility setup. Check the destination app; do not assume delivery from a spoken request alone. |
