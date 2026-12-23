@@ -4,6 +4,8 @@ Blondie can listen to a request, recognise an available skill and carry out its 
 
 **Before you start:** [Getting Started](GETTING_STARTED.md) explains installation, settings, models, Training Ground and permissions. Not all skills below are installed on every build. Check **SKILLS** for the current catalogue and enabled state, and **Settings → COMMANDS** for examples that are active on your phone. Features and exact wording can vary by version.
 
+For a skill-by-skill list with first steps and prerequisites, see the [Skill reference](SKILL_REFERENCE.md).
+
 ## How to use this guide
 
 Examples are things to try, not guarantees that every variation will be understood. Replace example names with your own contacts and places. If Blondie asks for clarification or confirmation, wait and review what she understood. A skill can require another feature, Android access, a model, an external app or a network service. If the app reports that something is unavailable, do not assume it happened.

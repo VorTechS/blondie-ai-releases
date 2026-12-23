@@ -57,7 +57,7 @@ You can stop here and return later. To make Blondie your home screen, set up a w
 
 - **Companion / eye:** tap it to speak. Wait for the listening indication, say “What time is it?” and pause. If a finish button is shown, you can tap it when you have finished.
 - **Pencil / text input:** show the typing field if you prefer not to speak. Type a request and tap **SEND**.
-- **Gear:** open Settings. Look for **KEY FEATURES**, **EXPERIMENTAL**, **COMMANDS**, **TRAINING GROUND**, and the Settings search box. Use **ADVANCED** if a setting is hidden in the simpler view.
+- **Gear:** open Settings. Look for **KEY FEATURES**, **EXPERIMENTAL**, **COMMANDS & HELP**, **TRAINING GROUND**, and the Settings search box. Use **ADVANCED** if a setting is hidden in the simpler view.
 - **SKILLS:** browse available skills, view their details and manage installation or enabled state.
 - **APPS:** find and open apps installed on your phone.
 - **MUTE:** controls Blondie's spoken output and associated input behaviour. If she is not responding, check the mute state before changing other settings.
@@ -198,7 +198,7 @@ If the list is empty, verify the model repository and connection. After changing
 5. Android may ask separately for a permission when a feature is used. Installing or enabling a skill does not grant Android permissions. A skill can also require a model, another skill, an installed app or an internet connection.
 6. To remove a package, review the displayed uninstall/dependency choices before confirming. Some built-in features or saved content may remain; do not assume either that all data will be deleted or that all integrations continue working.
 
-For concrete examples, see [Skills and Everyday Use](SKILLS_AND_EVERYDAY_USE.md). If a skill does not appear, its catalogue, your build or the phone may not support it yet. Check for a compatible app update and try discovery later.
+For skill-by-skill first steps, see the [Skill reference](SKILL_REFERENCE.md); for practical examples and combinations, see [Skills and Everyday Use](SKILLS_AND_EVERYDAY_USE.md). If a skill does not appear, its catalogue, your build or the phone may not support it yet. Check for a compatible app update and try discovery later.
 
 ### Try the Media Player
 
