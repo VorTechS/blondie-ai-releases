@@ -2,7 +2,7 @@
 
 These guides help you set up and try each skill. The **29 names in the main list** were checked against the Blondie 1.4.43 (build 443) catalogue on an Android emulator. The extra guides describe packages found in the current app source; they were not offered by that emulator catalogue. What you can install depends on your app version, catalogue, device and region. A package may activate integration code supplied by Blondie, so some updates also need an app update.
 
-The instructions and examples were reviewed against the available app source, package descriptions and the observed catalogue. **They have not all been tested end to end**: messages, alarms, car functions, external accounts and hardware-dependent features in particular require your own appropriate setup and testing. Labels and available commands may differ between builds; use **COMMANDS & HELP** and each skill's details for your installed version.
+The instructions and examples were reviewed against the available app source, package descriptions and the observed catalogue. On the build 443 emulator, 23 listed examples were rehearsed in Training Ground, along with two additional place examples; the normal Tokyo time query also returned an answer. Training Ground simulates actions, and some recognised examples receive only a generic response. **They have not all been tested end to end**: messages, alarms, car functions, external accounts and hardware-dependent features in particular require your own appropriate setup and testing. Labels and available commands may differ between builds; use **COMMANDS & HELP** and each skill's details for your installed version.
 
 ## Before you start
 
@@ -23,7 +23,7 @@ Start with **Android Features**, **Assistant Management** and **World Clock**; a
 
 **Set up:** Install and enable Alarms if offered. Open **Settings → KEY FEATURES → DAILY LIFE → Alarm Groups → Manage** to review or create groups. Android may ask for notification, exact-alarm or full-screen access; the available prompts depend on the phone. Build 443 showed a legacy/off entry rather than a normal available package, so availability must be checked on your build.
 
-**Try:** “List my alarm groups.” Create or edit an alarm in the app and inspect its time, days and sound. **Check:** Test a near-future alarm with the phone locked and audible before relying on it; battery restrictions, permissions and system settings can affect delivery. Removing a skill should not be assumed to delete saved alarms—check the app's removal notice.
+**Try:** If the Alarms feature is available and enabled, try “List my alarm groups.” Create or edit an alarm in the app and inspect its time, days and sound. On the reviewed emulator the skill was legacy/off and Training Ground did not match that phrase, so this example remains unverified on an enabled installation. **Check:** Test a near-future alarm with the phone locked and audible before relying on it; battery restrictions, permissions and system settings can affect delivery. Removing a skill should not be assumed to delete saved alarms—check the app's removal notice.
 
 ### Android Features
 
@@ -31,7 +31,7 @@ Start with **Android Features**, **Assistant Management** and **World Clock**; a
 
 **Set up:** Install it as a starter skill and enable only the features you want. Android can request access separately when you use a feature. Other skills may request one of these features as a dependency; read the installation review.
 
-**Try:** “What's my battery level?” or “Open Maps.” **If it doesn't work:** Check the feature is enabled and the destination app is installed. Some requests open Android settings or another app instead of changing a setting directly. Camera and notifications need their own access.
+**Try:** “What's my battery level?” or “Open Maps.” On the reviewed build 443 emulator, the battery practice returned “I couldn't read your battery status right now”; the reason is under investigation. **If it doesn't work:** Check the feature is enabled and the destination app is installed. Some requests open Android settings or another app instead of changing a setting directly. Camera and notifications need their own access.
 
 ### Assistant Management
 
@@ -101,9 +101,9 @@ Start with **Android Features**, **Assistant Management** and **World Clock**; a
 
 **What it does:** Supports saved places, navigation handoffs and place reminders.
 
-**Set up:** Enable the skill and save a place using the app's settings, or use “Save this place as home.” Location and network access may be needed; a maps app handles supported navigation. Background reminders can require additional location permissions and battery settings.
+**Set up:** Enable the skill and save a place using the app's available settings. Location and network access may be needed; a maps app handles supported navigation. Background reminders can require additional location permissions and battery settings.
 
-**Try:** “Remind me to buy milk when I get to home,” then “List place reminders.” Review the saved place and reminder before relying on it. **If it does not trigger:** Check the place, monitoring, permissions and battery restrictions. Android can delay location events; do not use place reminders for safety-critical tasks.
+**Try:** Check **COMMANDS & HELP** for the commands available on your build. On the reviewed build 443 emulator, “Save this place as home,” “Remind me to buy milk when I get to home” and “List place reminders” did not produce a successful Training Ground response, even though these examples appear in current source. Their normal operation has not been verified there; use the available settings and test before relying on a reminder. **If it does not trigger:** Check the place, monitoring, permissions and battery restrictions. Android can delay location events; do not use place reminders for safety-critical tasks.
 
 ### Routines
 
@@ -231,7 +231,7 @@ Start with **Android Features**, **Assistant Management** and **World Clock**; a
 
 ## Speaking voice engines
 
-These optional engines produce Blondie's spoken replies. They do **not** recognise your speech and do not replace a conversational AI model. You can begin with the system voice. For any engine: install and enable the skill, obtain a compatible pack from a source you trust, review its terms, then use **Settings → Voice & Hearing → CHANGE VOICE → IMPORT A VOICE** if the build offers that import. Preview, choose **USE VOICE**, and check **Spoken voice replies**, volume and speaker route. Voice names and available import options depend on the pack and build.
+These optional engines produce Blondie's spoken replies. They do **not** recognise your speech and do not replace a conversational AI model. You can begin with the system voice. For any engine: install and enable the skill, obtain a compatible pack from a source you trust, review its terms, then use **Settings → Voice & Hearing → CHANGE VOICE → IMPORT A VOICE** if the build offers that import. When more than one engine is installed, choose the matching engine in the **Choose a voice engine** prompt. Preview, choose **USE VOICE**, and check **Spoken voice replies**, volume and speaker route. Voice names and available import options depend on the pack and build.
 
 ### Kitten Voice Engine
 
@@ -241,13 +241,13 @@ These optional engines produce Blondie's spoken replies. They do **not** recogni
 
 ### Kokoro Voice Engine
 
-**Set up:** Install Kokoro Voice Engine and use a compatible Kokoro pack and the import/selection flow offered by your build. Review the engine and pack terms separately.
+**Set up:** Install Kokoro Voice Engine and use a compatible Kokoro pack and the import/selection flow offered by your build. The reviewed emulator's prompt requested a ZIP containing `model.onnx`, `voices.bin`, `tokens.txt`, `lexicon.txt` and `speakers.json`. Review the engine and pack terms separately.
 
 **Try:** Preview a voice, then select it and use **TEST SPEAKER**. **If it fails:** Check pack compatibility, storage, device resources, selection and speaker route. Generation speed depends on the device; this path has not been fully exercised in this review.
 
 ### Piper Voice Engine
 
-**Set up:** Install Piper Voice Engine and import a compatible Sherpa VITS/Piper-style pack using the app's offered flow. Not every Piper download has the files or format this build accepts; follow the pack instructions and terms.
+**Set up:** Install Piper Voice Engine and import a compatible Sherpa VITS/Piper-style pack using the app's offered flow. The reviewed emulator's prompt requested a ZIP with one Sherpa-compatible VITS ONNX model, `tokens.txt` and `lexicon.txt`; multi-speaker packs also need `speakers.json`. Not every Piper download has the files or format this build accepts; follow the pack instructions and terms.
 
 **Try:** Preview and select a voice, then test the speaker. **If it fails:** Check compatibility, storage, the chosen engine and audio route. This path has not been fully exercised in this review.
 

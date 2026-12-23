@@ -48,7 +48,7 @@ To get a skill, tap **SKILLS**, open its details, choose **ADD TO INSTALL**, the
 
 ### Places and Navigation
 
-**Use it for:** saved places, navigation and place reminders. **Try:** save a place in Settings, then ask for directions to it. A maps app, location and network access may be needed. Background reminders need extra permissions and Android can delay events; do not depend on them for safety-critical tasks.
+**Use it for:** saved places, navigation and place reminders. **Try:** save a place in Settings, then check the commands offered on your build. Three place-reminder examples did not work in build 443's Training Ground; see the [detailed guide](SKILL_GUIDES.md#places-and-navigation). A maps app, location and network access may be needed. Background reminders need extra permissions and Android can delay events; do not depend on them for safety-critical tasks.
 
 ### Routines
 
